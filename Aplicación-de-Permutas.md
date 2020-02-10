@@ -1,9 +1,9 @@
 Welcome to the dlgapermutas wiki!
 
 ## Actores
-- Ofertante: Alumno que oferta una solicitud de permuta.
-- Solicitante: Alumno interesado en aceptar una solicitud de permuta.
-- Delegación: Conjunto moderador de la aplicación.
+- **Ofertante:** Alumno que oferta una solicitud de permuta.
+- **Solicitante:** Alumno interesado en aceptar una solicitud de permuta.
+- **Delegación:** Conjunto moderador de la aplicación.
 
 ## Historias de Usuario
 
@@ -25,6 +25,11 @@ Welcome to the dlgapermutas wiki!
 - Como delegación quiero que los usuarios puedan reportar a otros usuarios para evitar conflictos.
 - Como delegación quiero que la aplicación sea de fácil acceso para que todos los usuarios puedan acceder.
 - Como delegación quiero que los usuarios posean un manual de uso para que sepan usar la aplicación.
+- Como delegación quiero que los usuarios tengan la información sobre los métodos de cambio de grupos para acelerar el proceso y evitar equivocaciones.
+- Como delegación quiero que la aplicación genere automáticamente el documento de permutas para agilizar el proceso.
+
+## Requisitos de Información
+
 
 ## Reglas de negocio
 
