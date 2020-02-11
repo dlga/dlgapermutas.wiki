@@ -1,4 +1,42 @@
-Welcome to the dlgapermutas wiki!
+# 1. Introducción
+## 1.1. Alcance
+## 1.2. Participantes en el proyecto
+### 1.2.1. Organizaciones participantes
+### 1.2.2. Personas participantes
+## 1.3. Objetivos del proyecto
+# 2. Información sobre el dominio del problema
+## 2.1. Introducción al dominio del problema
+## 2.2. Glosario de términos del dominio del problema
+# 3. Descripción de la situación actual
+## 3.1. Pros y contras de la situación actual
+### 3.1.1. Fortalezas de la situación actual
+### 3.1.2. Debilidades de la situación actual
+## 3.2. Modelos de procesos de negocio actuales
+### 3.2.1. Descripción de actores de negocio actuales
+### 3.2.2. Descripción de procesos de negocio actuales
+## 3.3. Entorno tecnológico actual
+### 3.3.1. Descripción del entorno de hardware actual
+### 3.3.2. Descripción del entorno de software actual
+# 4. Necesidades de negocio
+## 4.1. Objetivos de negocio
+## 4.2. Modelos de proceso de negocio a implantar
+### 4.2.1. Descripción de actores de negocio a implantar
+### 4.2.2. Descripción de procesos de negocio a implantar
+# 5. Descripción de los subsistemas del sistema a desarrollar
+# 6. Catálogo de requisitos del sistema a desarrollar
+## 6.1. Requisitos generales del sistema
+## 6.2. Casos de uso del sistema
+### 6.2.1. Diagramas de casos de uso del sistema
+### 6.2.2. Especificación de actores del sistema
+### 6.2.3. Especificación de casos de uso del sistema
+## 6.3. Requisitos funcionales del sistema
+### 6.3.1. Requisitos de información del sistema
+### 6.3.2. Requisitos de reglas de negocio del sistema
+### 6.3.3. Requisitos de conducta del sistema
+## 6.4. Requisitos no funcionales del sistema
+### 6.4.1 Requisitos de fiabilidad del sistema
+### 6.4.1 Requisitos de fiabilidad del sistema
+### 6.4.1 Requisitos de fiabilidad del sistema
 
 ## Actores
 - **Ofertante:** Alumno que oferta una solicitud de permuta.
