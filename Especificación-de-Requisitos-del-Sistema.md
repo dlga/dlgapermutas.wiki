@@ -34,9 +34,20 @@
 ### 6.3.2. Requisitos de reglas de negocio del sistema
 ### 6.3.3. Requisitos de conducta del sistema
 ## 6.4. Requisitos no funcionales del sistema
-### 6.4.1 Requisitos de fiabilidad del sistema
-### 6.4.1 Requisitos de fiabilidad del sistema
-### 6.4.1 Requisitos de fiabilidad del sistema
+### 6.4.1. Requisitos de fiabilidad del sistema
+### 6.4.2. Requisitos de usabilidad del sistema
+### 6.4.3. Requisitos de mantenibilidad del sistema
+### 6.4.4. Requisitos de eficiencia del sistema
+### 6.4.5. Requisitos de portabilidad del sistema
+### 6.4.6. Requisitos de seguridad del sistema
+### 6.4.7. Otros requisitos no funcionales del sistema
+## 6.5. Restricciones técnicas del sistema
+## 6.6. Requisitos de integración del sistema
+## 6.7. Información sobre trazabilidad
+
+
+***
+
 
 ## Actores
 - **Ofertante:** Alumno que oferta una solicitud de permuta.
