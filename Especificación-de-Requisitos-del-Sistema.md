@@ -1,9 +1,3 @@
-# Índice
-[1. Introducción](https://github.com/dlga/dlgapermutas/wiki/Especificaci%C3%B3n-de-Requisitos-del-Sistema#1-introducción)
-
-  [1.1. Alcance del proyecto](https://github.com/dlga/dlgapermutas/wiki/Especificaci%C3%B3n-de-Requisitos-del-Sistema#11-alcance-del-proyecto)
-***
-
 # 1. Introducción
 ## 1.1. Alcance del proyecto
 ## 1.2. Participantes en el proyecto
