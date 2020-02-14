@@ -31,6 +31,24 @@
 ### 6.2.3. Especificación de casos de uso del sistema
 ## 6.3. Requisitos funcionales del sistema
 ### 6.3.1. Requisitos de información del sistema
+- Como delegación quiero disponer de la siguiente información sobre un **usuario**:
+  - Nombre
+  - Titulación
+  - Correo electrónico
+
+- Como delegación quiero disponer de la siguiente información sobre las **ofertas de permuta**:
+  - Usuario ofertante
+  - Curso en el que se ofrece
+  - Grupo de origen
+  - Grupos deseados
+  - Fecha
+
+- Como delegación quiero disponer de la siguiente información sobre las **solicitudes de permuta**:
+  - Oferta solicitada
+  - Usuario solicitante
+  - Fecha
+  - 
+
 ### 6.3.2. Requisitos de reglas de negocio del sistema
 ### 6.3.3. Requisitos de conducta del sistema
 ## 6.4. Requisitos no funcionales del sistema
