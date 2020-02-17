@@ -19,6 +19,24 @@
 ### 3.3.2. Descripción del entorno de software actual
 # 4. Necesidades de negocio
 ## 4.1. Objetivos de negocio
+- **HU-001 - Publicar permutas:** Como ofertante quiero poder añadir una oferta de permuta para poder encontrar un cambio de grupo.
+- **HU-002 - Notificaciones de estado:** Como ofertante quiero recibir una notificación para estar enterado de las novedades de mis ofertas.
+- **HU-003 - Notificaciones optimizadas:** Como ofertante quiero recibir una notificación de mis posibles ofertas óptimas para estar al tanto de las ofertas que me interesan.
+- **HU-004 - Contacto con solicitantes:** Como ofertante quiero una forma de contacto con la persona solicitante para poder concretar los detalles del cambio.
+- **HU-005 - Limitaciones de solicitud:** Como ofertante quiero que cada solicitante solo realizar una solicitud para facilitar la búsqueda.
+- **HU-006 - Ver propias ofertas:** Como ofertante quiero poder listar mis ofertas para poder organizarlas fácilmente.
+- **HU-007 - Solicitar permutas:** Como solicitante quiero poder añadir una solicitud a una oferta para poder realizar un cambio de grupo.
+- **HU-008 - Notificaciones de solicitudes:** Como solicitante quiero recibir una notificación para estar enterado de las novedades de mis solicitudes.
+- **HU-009 - Ver propias solicitudes:** Como solicitante quiero poder listar mis solicitudes para poder organizarlas fácilmente.
+- **HU-010 - Gestión de solicitudes:** Como delegación quiero poder borrar solicitudes duplicadas para evitar el spam.
+- **HU-011 - Bloqueo de usuarios:** Como delegación quiero poder banear perfiles para evitar spammers.
+- **HU-012 - Gestión de ofertas antiguas:** Como delegación quiero poder gestionar las ofertas inactivas para poder filtrarlas mejor.
+- **HU-013 - Incidencias:** Como delegación quiero que los usuarios puedan reportarme las incidencias para poder arreglar los fallos.
+- **HU-014 - Reporte de usuarios:** Como delegación quiero que los usuarios puedan reportar a otros usuarios para evitar conflictos.
+- **HU-015 - Fácil acceso** Como delegación quiero que la aplicación sea de fácil acceso para que todos los usuarios puedan acceder.
+- **HU-016 - Manual de usuario** Como delegación quiero que los usuarios posean un manual de uso para que sepan usar la aplicación.
+- **HU-017 - Información sobre métodos alternativos:** Como delegación quiero que los usuarios tengan la información sobre los métodos de cambio de grupos para acelerar el proceso y evitar equivocaciones.
+- **HU-018 - Autogeneración de documentación relevante** Como delegación quiero que la aplicación genere automáticamente el documento de permutas para agilizar el proceso.
 ## 4.2. Modelos de proceso de negocio a implantar
 ### 4.2.1. Descripción de actores de negocio a implantar
 ### 4.2.2. Descripción de procesos de negocio a implantar
@@ -71,29 +89,6 @@
 - **Ofertante:** Alumno que oferta una solicitud de permuta.
 - **Solicitante:** Alumno interesado en aceptar una solicitud de permuta.
 - **Delegación:** Conjunto moderador de la aplicación.
-
-## Historias de Usuario
-
-- Como solicitante quiero poder añadir una solicitud a una oferta para poder realizar un cambio de grupo.
-- Como solicitante quiero recibir una notificación para estar enterado de las novedades de mis solicitudes.
-- Como solicitante quiero poder listar mis solicitudes para poder organizarlas fácilmente.
-
-- Como ofertante quiero poder añadir una oferta de permuta para poder encontrar un cambio de grupo.
-- Como ofertante quiero recibir una notificación para estar enterado de las novedades de mis ofertas.
-- Como ofertante quiero recibir una notificación de mis posibles ofertas óptimas para estar al tanto de las ofertas que me interesan.
-- Como ofertante quiero una forma de contacto con la persona solicitante para poder concretar los detalles del cambio.
-- Como ofertante quiero que cada solicitante solo pueda tener una solicitud para facilitar la búsqueda.
-- Como ofertante quiero poder listar mis ofertas para poder organizarlas fácilmente.
-
-- Como delegación quiero poder borrar solicitudes duplicadas para evitar el spam.
-- Como delegación quiero poder banear perfiles para evitar spammers.
-- Como delegación quiero poder gestionar las ofertas inactivas para poder filtrarlas mejor.
-- Como delegación quiero que los usuarios puedan reportarme las incidencias para poder arreglar los fallos.
-- Como delegación quiero que los usuarios puedan reportar a otros usuarios para evitar conflictos.
-- Como delegación quiero que la aplicación sea de fácil acceso para que todos los usuarios puedan acceder.
-- Como delegación quiero que los usuarios posean un manual de uso para que sepan usar la aplicación.
-- Como delegación quiero que los usuarios tengan la información sobre los métodos de cambio de grupos para acelerar el proceso y evitar equivocaciones.
-- Como delegación quiero que la aplicación genere automáticamente el documento de permutas para agilizar el proceso.
 
 ## Requisitos de Información
 
