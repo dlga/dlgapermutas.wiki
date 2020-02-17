@@ -52,25 +52,47 @@
 ### 6.2.3. Especificación de casos de uso del sistema
 ## 6.3. Requisitos funcionales del sistema
 ### 6.3.1. Requisitos de información del sistema
-- Como delegación quiero disponer de la siguiente información sobre un **usuario**:
+- **RI-001 - Información sobre los usuarios:** Como delegación quiero disponer de la siguiente información sobre un usuario:
   - Nombre
   - Titulación
   - Correo electrónico
 
-- Como delegación quiero disponer de la siguiente información sobre las **ofertas de permuta**:
+- **RI-002 - Información sobre las ofertas:** Como delegación quiero disponer de la siguiente información sobre las ofertas de permuta:
   - Usuario ofertante
   - Curso en el que se ofrece
   - Grupo de origen
   - Grupos deseados
   - Fecha
 
-- Como delegación quiero disponer de la siguiente información sobre las **solicitudes de permuta**:
+- **RI-003 - Información sobre las solicitudes:** Como delegación quiero disponer de la siguiente información sobre las solicitudes de permuta:
   - Oferta solicitada
   - Usuario solicitante
+  - Curso del solicitante
   - Fecha
-  - 
+
+- **RI-004 - Información sobre los baneos:** Como delegación quiero disponer de la siguiente información sobre los baneos de usuario:
+  - Usuario baneado
+  - Fecha de inicio
+  - Fecha de finalización
+  - Motivo
+
+- **RI-005 - Información sobre los reportes de errores:** Como delegación quiero disponer de la siguiente información sobre los reportes de errores:
+  - Usuario que reporta el error
+  - Fecha
+  - Estado del reporte
+  - Lugar donde ha sucedido el error
+  - Descripción del error
+
+- **RI-006 - Información sobre los reportes de usuario:** Como delegación quiero disponer de la siguiente información sobre los reportes de usuarios:
+  - Usuario que realiza el reporte
+  - Usuario reportado
+  - Fecha
+  - Descripción del reporte
 
 ### 6.3.2. Requisitos de reglas de negocio del sistema
+- **RN-001 - Restricción de ofertas:** Un mismo usuario no podrá ofertar más de una permuta por curso simultáneamente.
+- **RN-002 - Restricción de solicitudes:** Un mismo usuario no podrá realizar más de una solicitud por oferta.
+
 ### 6.3.3. Requisitos de conducta del sistema
 ## 6.4. Requisitos no funcionales del sistema
 ### 6.4.1. Requisitos de fiabilidad del sistema
