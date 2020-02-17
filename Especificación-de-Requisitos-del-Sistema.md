@@ -39,6 +39,9 @@
 - **HU-018 - Autogeneración de documentación relevante** Como delegación quiero que la aplicación genere automáticamente el documento de permutas para agilizar el proceso.
 ## 4.2. Modelos de proceso de negocio a implantar
 ### 4.2.1. Descripción de actores de negocio a implantar
+- **Ofertante:** Alumno que oferta una solicitud de permuta.
+- **Solicitante:** Alumno interesado en aceptar una solicitud de permuta.
+- **Delegación:** Conjunto moderador de la aplicación.
 ### 4.2.2. Descripción de procesos de negocio a implantar
 # 5. Descripción de los subsistemas del sistema a desarrollar
 # 6. Catálogo de requisitos del sistema a desarrollar
@@ -80,23 +83,3 @@
 ## 6.5. Restricciones técnicas del sistema
 ## 6.6. Requisitos de integración del sistema
 ## 6.7. Información sobre trazabilidad
-
-
-***
-
-
-## Actores
-- **Ofertante:** Alumno que oferta una solicitud de permuta.
-- **Solicitante:** Alumno interesado en aceptar una solicitud de permuta.
-- **Delegación:** Conjunto moderador de la aplicación.
-
-## Requisitos de Información
-
-
-## Reglas de negocio
-
-- Un solicitante solo puede tener una solicitud por curso.
-
-## Requisitos funcionales
-
-- 
