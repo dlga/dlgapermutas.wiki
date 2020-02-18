@@ -59,6 +59,7 @@
 
 - **RI-002 - Información sobre las ofertas:** Como delegación quiero disponer de la siguiente información sobre las ofertas de permuta:
   - Usuario ofertante
+  - Grado perteneciente
   - Curso en el que se ofrece
   - Grupo de origen
   - Grupos deseados
@@ -92,6 +93,13 @@
 ### 6.3.2. Requisitos de reglas de negocio del sistema
 - **RN-001 - Restricción de ofertas:** Un mismo usuario no podrá ofertar más de una permuta por curso simultáneamente.
 - **RN-002 - Restricción de solicitudes:** Un mismo usuario no podrá realizar más de una solicitud por oferta.
+- **RN-003 - Restricción de uso:** Un usuario que esté baneado no podrá hacer uso del sistema.
+- **RN-004 - Eliminación de permutas:** Un usuario no puede eliminar ofertas o solicitudes ajenas.
+- **RN-005 - Usuario de la escuela:** No puedes ofrecer o solicitar una permuta si no eres alumno de la ETSII.
+- **RN-006 - Solicitudes del mismo grado:** Un usuario no puede solicitar una permuta que no sea del grado en el que está matriculado.
+- **RN-007 - Autosolicitudes:** Un usuario no puede solicitarse una permuta a sí mismo.
+- **RN-008 - Solicitudes dentro de un mismo grupo:** Un usuario no puede solicitar una permuta a su propio grupo.
+- **RN-009 - Acceso del alumnado:** Solo los alumnos pueden acceder al sistema.
 
 ### 6.3.3. Requisitos de conducta del sistema
 ## 6.4. Requisitos no funcionales del sistema
