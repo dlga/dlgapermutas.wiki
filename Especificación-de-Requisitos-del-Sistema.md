@@ -57,6 +57,11 @@
   - Titulación
   - Correo electrónico
 
+- **RI-002 - Información sobre las asignaturas:** Como delegación quiero disponer de la siguiente información sobre las asignaturas:
+  - Nombre
+  - Grado
+  - Curso
+
 - **RI-002 - Información sobre las ofertas:** Como delegación quiero disponer de la siguiente información sobre las ofertas de permuta:
   - Usuario ofertante
   - Grado perteneciente
@@ -64,6 +69,7 @@
   - Grupo de origen
   - Grupos deseados
   - Fecha
+  - Asignaturas
 
 - **RI-003 - Información sobre las solicitudes:** Como delegación quiero disponer de la siguiente información sobre las solicitudes de permuta:
   - Oferta solicitada
