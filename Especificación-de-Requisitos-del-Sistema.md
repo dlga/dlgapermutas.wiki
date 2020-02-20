@@ -62,7 +62,7 @@
   - Grado
   - Curso
 
-- **RI-002 - Información sobre las ofertas:** Como delegación quiero disponer de la siguiente información sobre las ofertas de permuta:
+- **RI-003 - Información sobre las ofertas:** Como delegación quiero disponer de la siguiente información sobre las ofertas de permuta:
   - Usuario ofertante
   - Grado perteneciente
   - Curso en el que se ofrece
@@ -71,26 +71,26 @@
   - Fecha
   - Asignaturas
 
-- **RI-003 - Información sobre las solicitudes:** Como delegación quiero disponer de la siguiente información sobre las solicitudes de permuta:
+- **RI-004 - Información sobre las solicitudes:** Como delegación quiero disponer de la siguiente información sobre las solicitudes de permuta:
   - Oferta solicitada
   - Usuario solicitante
   - Curso del solicitante
   - Fecha
 
-- **RI-004 - Información sobre los baneos:** Como delegación quiero disponer de la siguiente información sobre los baneos de usuario:
+- **RI-005 - Información sobre los baneos:** Como delegación quiero disponer de la siguiente información sobre los baneos de usuario:
   - Usuario baneado
   - Fecha de inicio
   - Fecha de finalización
   - Motivo
 
-- **RI-005 - Información sobre los reportes de errores:** Como delegación quiero disponer de la siguiente información sobre los reportes de errores:
+- **RI-006 - Información sobre los reportes de errores:** Como delegación quiero disponer de la siguiente información sobre los reportes de errores:
   - Usuario que reporta el error
   - Fecha
   - Estado del reporte
   - Lugar donde ha sucedido el error
   - Descripción del error
 
-- **RI-006 - Información sobre los reportes de usuario:** Como delegación quiero disponer de la siguiente información sobre los reportes de usuarios:
+- **RI-007 - Información sobre los reportes de usuario:** Como delegación quiero disponer de la siguiente información sobre los reportes de usuarios:
   - Usuario que realiza el reporte
   - Usuario reportado
   - Fecha
@@ -106,6 +106,7 @@
 - **RN-007 - Autosolicitudes:** Un usuario no puede solicitarse una permuta a sí mismo.
 - **RN-008 - Solicitudes dentro de un mismo grupo:** Un usuario no puede solicitar una permuta a su propio grupo.
 - **RN-009 - Acceso del alumnado:** Solo los alumnos pueden acceder al sistema.
+- **RN-010 - Asignaturas por curso:** En una oferta solo se podrán incluir asignaturas del curso de la oferta.
 
 ### 6.3.3. Requisitos de conducta del sistema
 ## 6.4. Requisitos no funcionales del sistema
